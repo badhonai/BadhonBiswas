@@ -4,11 +4,11 @@ import React from 'react';
 
 function Gallery() {
   const images = [
-    { id: 1, img: "/5.jpg", alt: "Badhon Biswas" },
-    { id: 2, img: "/4.jpg", alt: "Badhon Biswas" },
-    { id: 3, img: "/2.jpg", alt: "Badhon Biswas" },
-    { id: 4, img: "/3.jpg", alt: "Badhon Biswas" },
-    { id: 5, img: "/1.jpg", alt: "Badhon Biswas" }
+    { id: 1, img: "/pfp.webp", alt: "Badhon Biswas" },
+    { id: 2, img: "/pfp.webp", alt: "Badhon Biswas" },
+    { id: 3, img: "/pfp.webp", alt: "Badhon Biswas" },
+    { id: 4, img: "/pfp.webp", alt: "Badhon Biswas" },
+    { id: 5, img: "/pfp.webp", alt: "Badhon Biswas" }
   ];
 
   return (

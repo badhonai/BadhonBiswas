@@ -40,7 +40,7 @@ function Header() {
             style={{ backgroundImage: "url('/6.jpg')" }}
           ></div>
           <div className="box2">
-            <img src="/1.jpg" alt="Badhon Biswas" width="50px" />
+            <img src="/pfp.webp" alt="Badhon Biswas" width="50px" />
             <p>@badhontech</p>
             <a href="https://github.com/badhontech">
               <button>Follow</button>
